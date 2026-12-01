@@ -1,19 +1,10 @@
-# Engineering Study Planner
-A static, responsive study calendar for 1 December 2026 – 28 February 2027. No dependencies, accounts or server required.
+# Engineering Study Planner v2
+Editable static planner, December 1 2026 to February 28 2027.
 
-## Run locally
-Open `index.html` in your browser, or run `python -m http.server 8000` in this folder and visit `http://localhost:8000`.
+## Upgrade
+Upload all four files to the root of the existing GitHub repository, replacing the old files. Commit to the published branch. No new repository is needed. Open the same GitHub Pages URL and refresh after deployment. Existing v1 completion marks are migrated automatically on the same browser and URL.
 
-## Publish to GitHub Pages
-1. Create a new public repository on GitHub, e.g. `engineering-study-planner`.
-2. Upload `index.html`, `style.css`, `app.js` and this README to the root of the repository.
-3. Open Settings > Pages. Under Build and deployment, select Deploy from a branch, then `main` and `/ (root)`, and save.
-4. GitHub will display the published URL in Pages settings when deployment completes.
+## Use
+Select a date, click Edit beside an activity, or + Add. Change the title, category, start/end times, or notes. Apply to one day or to the current and later occurrences on the same weekday. Recurring edits preserve fields you have not changed. Delete uses the selected scope. Add custom subjects using the footer. Reset individual days or the whole planner; resets clear relevant completion marks. Export a backup before resetting. Dashboard totals recalculate from the edited schedule. The weekly curriculum is the original reference syllabus.
 
-## Features
-- Three-month calendar and daily study and exercise checklists
-- 13-week curriculum, Sunday recovery, six-hour study days
-- Local browser progress tracking, JSON backup and restore
-- Responsive mobile and desktop layout
-
-Progress is local to the browser and origin. It does not sync across devices; use export/import to transfer it. The schedule is fixed in the source code. The actual holiday totals are 462 study hours and 77 workout hours. Individual subject totals are maths 154, physics 128, computer science 103, applied maths 77.
+Data is stored in your browser, not on GitHub. Use Export backup and Import backup to transfer data between browsers. There is no automatic cross-device sync. Old completion-only backups are supported. Overlapping activities are allowed and count separately in totals.
